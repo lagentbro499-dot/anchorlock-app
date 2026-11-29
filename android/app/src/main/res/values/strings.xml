@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AnchorLock</string>
+    <string name="title_activity_main">AnchorLock</string>
+    <string name="package_name">com.mhkdigital.anchorlock</string>
+    <string name="custom_url_scheme">com.mhkdigital.anchorlock</string>
+</resources>
